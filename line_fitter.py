@@ -34,8 +34,8 @@ for a in range(1000):
     print("Square of error: ",loss)
     print("-------------------")
 
-#plt.plot(losses[:50])
-#plt.show()
+plt.plot(losses)
+plt.show()
 
 plt.scatter(xs, ys)
 plt.plot([0, 2], [b, w*2+b])
