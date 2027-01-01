@@ -1,6 +1,6 @@
 x = 4
 w = 1
-lr=0.05
+lr=0.0625
 target = 6
 for i in range(10):
     guess = w*x
