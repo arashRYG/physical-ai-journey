@@ -7,3 +7,14 @@
 - What I can explain now: why the sign of the error moves w up or down. Why a step that is too big runs away. The limit is 1 / x², so it depends on the input but not on the target.
 - What I still don't understand: how to define weights in much bigger neural networks?
 - Next step: explain training in five sentences, rebuild the loop from a blank file, then commit and push.
+
+
+### January 1, 2027, week 1, project 2
+
+- Time spent: 2 hours
+- What I predicted: 0.01 falls later but also reaches about 0.25. 0.5 bounces and never stabilizes.
+- What happened: 0.01 ended near 0.23. 0.5 grew until the loss overflowed.
+- What broke, and why: I didn't reset the sums each round. I saved the loss before averaging it, then once per point instead of once per round.
+- What I can explain now: why we average over the points, why the loss stops above 0 with noisy data, and how to spot a learning rate that is too high.
+- What I still don't understand: i still dont get why we have the factor 2 in the equation for w. why not some other equation?
+- Next step: project 3, tiny backpropagation engine.
