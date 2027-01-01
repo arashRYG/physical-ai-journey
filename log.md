@@ -1,0 +1,1 @@
+Week 1: installed Git and made my repository.
